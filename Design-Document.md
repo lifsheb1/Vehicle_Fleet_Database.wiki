@@ -23,7 +23,7 @@ ER model:
 Mapping to Relational Schema:
 
 
-
+![image](https://github.com/TCNJ-degoodj/cab-project-02-7/blob/main/docs/3/Relational_Schema.jpeg)
 
 
 Estimates:
