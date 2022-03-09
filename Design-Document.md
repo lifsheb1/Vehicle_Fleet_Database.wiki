@@ -7,7 +7,7 @@ ER model:
 
 
 
-
+![image](https://github.com/TCNJ-degoodj/cab-project-02-7/blob/main/docs/3/ER%20Diagram%20Stage3.png)
 
 
 
