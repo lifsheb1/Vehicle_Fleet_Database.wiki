@@ -13,4 +13,4 @@
 [Mid-Semester Report](https://github.com/TCNJ-degoodj/cab-project-02-7/blob/main/docs/Mid-Semester%20Report/Midterm%20Report.pdf)
 
 # Database Design
-[Database Design](https://github.com/TCNJ-degoodj/cab-project-02-7/blob/main/docs/4/Stage%204.pdf)
+[Database Design](https://github.com/TCNJ-degoodj/cab-project-02-7/blob/main/docs/4/Updated%20Stage%204.pdf)
